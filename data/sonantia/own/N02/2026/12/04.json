@@ -1,0 +1,207 @@
+{
+  "network_id": "sonantia-network",
+  "protocol_version": "1.0",
+  "network_epoch": "SN1-2026-08-02",
+  "document_type": "daily-archive",
+  "origin_node_id": "N02",
+  "date": "2026-12-04",
+  "message_count": 1,
+  "first_sequence": 872,
+  "last_sequence": 872,
+  "messages": [
+    {
+      "network_id": "sonantia-network",
+      "protocol_version": "1.0",
+      "network_epoch": "SN1-2026-08-02",
+      "message_id": "SN1-N02-2026-12-04T10-19-06Z-000872",
+      "origin_node_id": "N02",
+      "sequence": 872,
+      "created_at": "2026-12-04T10:19:06Z",
+      "visibility": "public",
+      "language": "es",
+      "text": "Desde Nueva York, el cielo cubierto da marco a otra observación. La lectura del firmamento en este instante presenta la Luna a 23,064668° sobre el horizonte local. Esta observación da paso a la idea de que en el momento oportuno, David Alexander Bijman Molina obtiene condiciones laborales cada vez más favorables.",
+      "context": {
+        "location": {
+          "zone": "north-america",
+          "country": "Estados Unidos",
+          "country_code": "US",
+          "city": "Nueva York",
+          "timezone": "America/New_York",
+          "latitude": 40.7789,
+          "longitude": -73.9692,
+          "elevation_m": 43.0
+        },
+        "weather": {
+          "status": "available",
+          "provider": "open-meteo-current",
+          "requested_at": "2026-12-04T10:19:06Z",
+          "observed_at": "2026-12-04T10:15:00Z",
+          "condition_provider": "open-meteo-current",
+          "condition_observed_at": "2026-12-04T10:15:00Z",
+          "measurement_source_count": 1,
+          "measurement_source_codes": [
+            "open-meteo-current"
+          ],
+          "location": {
+            "latitude": 40.78858,
+            "longitude": -73.9661
+          },
+          "data": {
+            "temperature_c": 7.0,
+            "relative_humidity_percent": 79.0,
+            "precipitation_mm": 0.0,
+            "pressure_hpa": 1024.9,
+            "wind_speed_kmh": 7.4,
+            "solar_radiation_wm2": 0.0,
+            "condition_code": 3
+          }
+        },
+        "astronomy": {
+          "status": "available",
+          "generated_at": "2026-12-04T10:19:06Z",
+          "observer": {
+            "code": "coord@399",
+            "name": "Nueva York · coordenadas N02",
+            "longitude_deg": -73.9692,
+            "latitude_deg": 40.7789,
+            "elevation_km": 0.043,
+            "timezone": "America/New_York"
+          },
+          "target_count": 21,
+          "available_target_count": 21,
+          "reference_target": {
+            "name": "Sol",
+            "kind": "estrella",
+            "icon": "☀️",
+            "azimuth_deg": 103.21237,
+            "elevation_deg": -19.265316,
+            "visibility": "bajo el horizonte"
+          }
+        },
+        "geology": {
+          "status": "available",
+          "provider": "usgs-earthquakes",
+          "provider_label": "U.S. Geological Survey (USGS)",
+          "region_label": "Región geológica cercana a N02",
+          "country_code": "US",
+          "generated_at": "2026-12-04T10:19:06Z",
+          "observed_at": "2026-11-27T21:54:39Z",
+          "window_hours": 168,
+          "search_stage": "regional-7d",
+          "count": 1,
+          "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-11-27T10%3A19%3A06Z&endtime=2026-12-04T10%3A19%3A06Z&eventtype=earthquake&orderby=time&limit=200&latitude=40.7789&longitude=-73.9692&maxradiuskm=550",
+          "recent_event": {
+            "event_id": "us6000ue09",
+            "occurred_at": "2026-11-27T21:54:39Z",
+            "local_time": "2026-11-27 16:54:39",
+            "location": "5 km WNW of Laconia, New Hampshire",
+            "magnitude": 2.5,
+            "magnitude_text": "2.5",
+            "depth_km": 9.582,
+            "depth": "9.6 km",
+            "latitude": 43.5472,
+            "longitude": -71.5339,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue09"
+          }
+        },
+        "economy": {
+          "status": "available",
+          "provider": "us-economic-data",
+          "provider_label": "Federal Reserve Economic Data (FRED)",
+          "region_label": "Estados Unidos",
+          "country_code": "US",
+          "generated_at": "2026-12-04T10:19:06Z",
+          "observed_at": "2026-12-03T00:00:00Z",
+          "date": "Indicadores oficiales · 2026-12-03",
+          "indicators": [
+            {
+              "label": "Euro (USD por EUR)",
+              "value": "1,0894",
+              "group": "general"
+            },
+            {
+              "label": "Libra (USD por GBP)",
+              "value": "1,3023",
+              "group": "general"
+            },
+            {
+              "label": "Yen (JPY por USD)",
+              "value": "159,28",
+              "group": "general"
+            },
+            {
+              "label": "Dólar canadiense",
+              "value": "1,4367",
+              "group": "general"
+            }
+          ],
+          "inflation": [
+            {
+              "label": "IPC mensual",
+              "value": "0,17%",
+              "group": "inflation"
+            },
+            {
+              "label": "IPC anual",
+              "value": "—",
+              "group": "inflation"
+            },
+            {
+              "label": "Tasa Fed",
+              "value": "4%",
+              "group": "inflation"
+            }
+          ],
+          "source_url": "https://fred.stlouisfed.org/"
+        }
+      },
+      "generator": {
+        "generator_id": "sonantia-context-composer-06",
+        "catalog_version": "2026-08-10-catalog-extended-04",
+        "catalog_hash": "sha256:cc084f35f041392fadf131a3692c722505bc9c54f394fcb2f8ab90135011d72b",
+        "group_id": "contextual",
+        "selection_policy": "deterministic_factorized",
+        "selected_values": [
+          {
+            "part_id": "opening",
+            "value_id": "apertura-contextual-cloudy-0261"
+          },
+          {
+            "part_id": "opening-family",
+            "value_id": "cloudy"
+          },
+          {
+            "part_id": "source-astronomy",
+            "value_id": "fuente-astro-125-luna-altura"
+          },
+          {
+            "part_id": "declaration",
+            "value_id": "declaracion-ampliada-203"
+          },
+          {
+            "part_id": "declaration-family",
+            "value_id": "bridge"
+          },
+          {
+            "part_id": "declaration-family",
+            "value_id": "neutral"
+          },
+          {
+            "part_id": "declaration-family",
+            "value_id": "observation"
+          },
+          {
+            "part_id": "affirmation",
+            "value_id": "consolidado-frase-006175"
+          },
+          {
+            "part_id": "source-selection",
+            "value_id": "astronomy"
+          }
+        ],
+        "affirmation_text": "En el momento oportuno, David Alexander Bijman Molina obtiene condiciones laborales cada vez más favorables."
+      },
+      "content_hash": "sha256:1ee3e2b33c5359d9bb86a8c4242e257e785a905d8a22ca625bb3a210297b82c6"
+    }
+  ]
+}
