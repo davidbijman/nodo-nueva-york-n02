@@ -5,10 +5,386 @@
   "document_type": "relay",
   "relay_node_id": "N02",
   "origin_node_id": "N01",
-  "generated_at": "2026-12-18T09:49:27Z",
+  "generated_at": "2026-12-18T16:21:20Z",
   "retention_hours": 168,
   "message_count": 28,
   "messages": [
+    {
+      "network_id": "sonantia-network",
+      "protocol_version": "1.0",
+      "network_epoch": "SN1-2026-08-02",
+      "message_id": "SN1-N01-2026-12-18T16-11-23Z-000500",
+      "origin_node_id": "N01",
+      "sequence": 500,
+      "created_at": "2026-12-18T16:11:23Z",
+      "visibility": "public",
+      "language": "es",
+      "text": "La lluvia modifica el paisaje y el nodo registra otro instante; comienza otro ciclo del nodo. El registro del entorno incluye una humedad relativa de 47,5 %, así como una radiación solar de 269,91 W/m². Desde la conversación entre nodos, señalamos que mientras David Alexander Bijman Molina recibe con calma cada nuevo logro, también David asume responsabilidades de mayor alcance con seguridad.",
+      "context": {
+        "location": {
+          "zone": "south-america",
+          "country": "Chile",
+          "country_code": "CL",
+          "city": "Santiago",
+          "timezone": "America/Santiago",
+          "latitude": -33.4164,
+          "longitude": -70.6068,
+          "elevation_m": 560.0
+        },
+        "weather": {
+          "status": "available",
+          "provider": "redmeteo-station-aggregate",
+          "requested_at": "2026-12-18T16:11:23Z",
+          "observed_at": "2026-12-18T16:08:17Z",
+          "condition_provider": "open-meteo-current",
+          "condition_observed_at": "2026-12-18T16:00:00Z",
+          "measurement_source_count": 2,
+          "measurement_source_codes": [
+            "RMCL0174",
+            "RMCL0059"
+          ],
+          "location": {
+            "latitude": -33.4164,
+            "longitude": -70.6068
+          },
+          "data": {
+            "temperature_c": 24.8,
+            "relative_humidity_percent": 47.5,
+            "precipitation_mm": 0.0,
+            "pressure_hpa": 1015.81,
+            "wind_speed_kmh": null,
+            "solar_radiation_wm2": 269.91,
+            "condition_code": 51
+          }
+        },
+        "astronomy": {
+          "status": "available",
+          "generated_at": "2026-12-18T16:11:23Z",
+          "observer": {
+            "code": "coord@399",
+            "name": "Santiago · coordenadas N01",
+            "longitude_deg": -70.6068,
+            "latitude_deg": -33.4164,
+            "elevation_km": 0.56,
+            "timezone": "America/Santiago"
+          },
+          "target_count": 21,
+          "available_target_count": 21,
+          "reference_target": {
+            "name": "Sol",
+            "kind": "estrella",
+            "icon": "☀️",
+            "azimuth_deg": 33.406786,
+            "elevation_deg": 78.236748,
+            "visibility": "sobre el horizonte"
+          }
+        },
+        "geology": {
+          "status": "available",
+          "provider": "chile-csn",
+          "provider_label": "Centro Sismológico Nacional",
+          "region_label": "Chile",
+          "country_code": "CL",
+          "generated_at": "2026-12-18T16:11:23Z",
+          "observed_at": "2026-12-18T15:20:21Z",
+          "window_hours": 24,
+          "count": 37,
+          "source_url": "https://www.sismologia.cl/sismicidad/sismos-por-dia.html",
+          "recent_event": {
+            "event_id": "20261218T122021-001",
+            "occurred_at": "2026-12-18T15:20:21Z",
+            "local_time": "2026-12-18 12:20:21",
+            "location": "69 km al SE de Socaire",
+            "magnitude": 2.5,
+            "magnitude_text": "2.5 Mlv",
+            "depth_km": 223.0,
+            "depth": "223 km",
+            "latitude": -24.06,
+            "longitude": -67.44,
+            "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398267.html"
+          }
+        },
+        "economy": {
+          "status": "available",
+          "provider": "chile-bcentral",
+          "provider_label": "Banco Central de Chile",
+          "region_label": "Chile",
+          "country_code": "CL",
+          "generated_at": "2026-12-18T16:11:23Z",
+          "observed_at": "2026-12-18T16:11:23Z",
+          "date": "18 de diciembre de 2026",
+          "indicators": [
+            {
+              "label": "UF",
+              "value": "—",
+              "group": "general"
+            },
+            {
+              "label": "UTM (DIC)",
+              "value": "$72.802",
+              "group": "general"
+            },
+            {
+              "label": "Dólar observado",
+              "value": "—",
+              "group": "general"
+            },
+            {
+              "label": "Euro",
+              "value": "—",
+              "group": "general"
+            }
+          ],
+          "inflation": [
+            {
+              "label": "IPC (NOV) mensual",
+              "value": "0,6",
+              "group": "inflation"
+            },
+            {
+              "label": "IPC (NOV) anual",
+              "value": "4,8",
+              "group": "inflation"
+            },
+            {
+              "label": "TPM",
+              "value": "—",
+              "group": "inflation"
+            }
+          ],
+          "source_url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+        }
+      },
+      "generator": {
+        "generator_id": "sonantia-context-composer-06",
+        "catalog_version": "2026-08-10-catalog-extended-04",
+        "catalog_hash": "sha256:cc084f35f041392fadf131a3692c722505bc9c54f394fcb2f8ab90135011d72b",
+        "group_id": "contextual",
+        "selection_policy": "deterministic_factorized",
+        "selected_values": [
+          {
+            "part_id": "opening",
+            "value_id": "apertura-contextual-rain-0214"
+          },
+          {
+            "part_id": "opening-family",
+            "value_id": "rain"
+          },
+          {
+            "part_id": "source-weather",
+            "value_id": "fuente-clima-ampliada-003-meteo-pair-07-canonical-asi-como"
+          },
+          {
+            "part_id": "declaration",
+            "value_id": "declaracion-ampliada-154"
+          },
+          {
+            "part_id": "declaration-family",
+            "value_id": "neutral"
+          },
+          {
+            "part_id": "affirmation",
+            "value_id": "consolidado-frase-007707"
+          },
+          {
+            "part_id": "source-selection",
+            "value_id": "weather"
+          }
+        ],
+        "affirmation_text": "Mientras David Alexander Bijman Molina recibe con calma cada nuevo logro, también David asume responsabilidades de mayor alcance con seguridad."
+      },
+      "content_hash": "sha256:6b76d6af68bec8efaecb0a1b48fa53094cabbd93afb9e6eae7a9dfb6daab4b2a"
+    },
+    {
+      "network_id": "sonantia-network",
+      "protocol_version": "1.0",
+      "network_epoch": "SN1-2026-08-02",
+      "message_id": "SN1-N01-2026-12-18T10-10-29Z-000499",
+      "origin_node_id": "N01",
+      "sequence": 499,
+      "created_at": "2026-12-18T10:10:29Z",
+      "visibility": "public",
+      "language": "es",
+      "text": "Los registros de Santiago dan paso a una nueva composición. El contexto geológico de la hora recoge un sismo de magnitud 4,5 con ubicaci?n reportada como 140 km al NE de Socaire, ocurrido hace aproximadamente 10,8 horas. El ciclo actual vuelve a señalar que la evolución familiar de David Alexander Bijman Molina se hace visible: su futuro familiar se abre a nuevas posibilidades de felicidad y su familia avanza hacia una convivencia más próspera emocionalmente.",
+      "context": {
+        "location": {
+          "zone": "south-america",
+          "country": "Chile",
+          "country_code": "CL",
+          "city": "Santiago",
+          "timezone": "America/Santiago",
+          "latitude": -33.4164,
+          "longitude": -70.6068,
+          "elevation_m": 560.0
+        },
+        "weather": {
+          "status": "available",
+          "provider": "redmeteo-station-aggregate",
+          "requested_at": "2026-12-18T10:10:29Z",
+          "observed_at": "2026-12-18T10:08:17Z",
+          "condition_provider": "open-meteo-current",
+          "condition_observed_at": "2026-12-18T10:00:00Z",
+          "measurement_source_count": 2,
+          "measurement_source_codes": [
+            "RMCL0174",
+            "RMCL0059"
+          ],
+          "location": {
+            "latitude": -33.4164,
+            "longitude": -70.6068
+          },
+          "data": {
+            "temperature_c": 17.45,
+            "relative_humidity_percent": 69.5,
+            "precipitation_mm": 0.0,
+            "pressure_hpa": 1017.11,
+            "wind_speed_kmh": null,
+            "solar_radiation_wm2": 5.96,
+            "condition_code": 3
+          }
+        },
+        "astronomy": {
+          "status": "available",
+          "generated_at": "2026-12-18T10:10:29Z",
+          "observer": {
+            "code": "coord@399",
+            "name": "Santiago · coordenadas N01",
+            "longitude_deg": -70.6068,
+            "latitude_deg": -33.4164,
+            "elevation_km": 0.56,
+            "timezone": "America/Santiago"
+          },
+          "target_count": 21,
+          "available_target_count": 21,
+          "reference_target": {
+            "name": "Sol",
+            "kind": "estrella",
+            "icon": "☀️",
+            "azimuth_deg": 113.458527,
+            "elevation_deg": 7.007365,
+            "visibility": "sobre el horizonte"
+          }
+        },
+        "geology": {
+          "status": "available",
+          "provider": "chile-csn",
+          "provider_label": "Centro Sismológico Nacional",
+          "region_label": "Chile",
+          "country_code": "CL",
+          "generated_at": "2026-12-18T10:10:29Z",
+          "observed_at": "2026-12-18T08:32:44Z",
+          "window_hours": 24,
+          "count": 39,
+          "source_url": "https://www.sismologia.cl/sismicidad/sismos-por-dia.html",
+          "recent_event": {
+            "event_id": "20261218T053244-001",
+            "occurred_at": "2026-12-18T08:32:44Z",
+            "local_time": "2026-12-18 05:32:44",
+            "location": "32 km al S de Lebu",
+            "magnitude": 3.2,
+            "magnitude_text": "3.2 Mlv",
+            "depth_km": 30.0,
+            "depth": "30 km",
+            "latitude": -37.896,
+            "longitude": -73.593,
+            "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/398223.html"
+          }
+        },
+        "economy": {
+          "status": "available",
+          "provider": "chile-bcentral",
+          "provider_label": "Banco Central de Chile",
+          "region_label": "Chile",
+          "country_code": "CL",
+          "generated_at": "2026-12-18T10:10:29Z",
+          "observed_at": "2026-12-18T10:10:29Z",
+          "date": "18 de diciembre de 2026",
+          "indicators": [
+            {
+              "label": "UF",
+              "value": "$41.574,08",
+              "group": "general"
+            },
+            {
+              "label": "UTM (DIC)",
+              "value": "$72.802",
+              "group": "general"
+            },
+            {
+              "label": "Dólar observado",
+              "value": "$1.012,70",
+              "group": "general"
+            },
+            {
+              "label": "Euro",
+              "value": "$1.084,96",
+              "group": "general"
+            }
+          ],
+          "inflation": [
+            {
+              "label": "IPC (NOV) mensual",
+              "value": "0,6",
+              "group": "inflation"
+            },
+            {
+              "label": "IPC (NOV) anual",
+              "value": "4,8",
+              "group": "inflation"
+            },
+            {
+              "label": "TPM",
+              "value": "4,75%",
+              "group": "inflation"
+            }
+          ],
+          "source_url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
+        }
+      },
+      "generator": {
+        "generator_id": "sonantia-context-composer-06",
+        "catalog_version": "2026-08-10-catalog-extended-04",
+        "catalog_hash": "sha256:cc084f35f041392fadf131a3692c722505bc9c54f394fcb2f8ab90135011d72b",
+        "group_id": "contextual",
+        "selection_policy": "deterministic_factorized",
+        "selected_values": [
+          {
+            "part_id": "opening",
+            "value_id": "apertura-ampliada-113"
+          },
+          {
+            "part_id": "opening-family",
+            "value_id": "general"
+          },
+          {
+            "part_id": "source-geology",
+            "value_id": "fuente-geologia-081-sismo-magnitud-sismo-antiguedad"
+          },
+          {
+            "part_id": "declaration",
+            "value_id": "declaracion-ampliada-102"
+          },
+          {
+            "part_id": "declaration-family",
+            "value_id": "neutral"
+          },
+          {
+            "part_id": "declaration-family",
+            "value_id": "renewal"
+          },
+          {
+            "part_id": "affirmation",
+            "value_id": "consolidado-frase-002470"
+          },
+          {
+            "part_id": "source-selection",
+            "value_id": "geology"
+          }
+        ],
+        "affirmation_text": "La evolución familiar de David Alexander Bijman Molina se hace visible: su futuro familiar se abre a nuevas posibilidades de felicidad y su familia avanza hacia una convivencia más próspera emocionalmente."
+      },
+      "content_hash": "sha256:a06b0c70edb4aac90d149cbfbfb46df28a4d4f6b0bf6e06a8a3a04c1ebd84bc2"
+    },
     {
       "network_id": "sonantia-network",
       "protocol_version": "1.0",
@@ -4940,386 +5316,6 @@
         "affirmation_text": "Cada jornada crea mejores condiciones para David Alexander Bijman Molina: David mantiene una relación sana y consciente con el dinero y la salud financiera de David encuentra nuevas oportunidades para crecer."
       },
       "content_hash": "sha256:24e984e17d09f175ee27bcceb115a0d81da9c7569387baa7f0d5b9dc1ec36afe"
-    },
-    {
-      "network_id": "sonantia-network",
-      "protocol_version": "1.0",
-      "network_epoch": "SN1-2026-08-02",
-      "message_id": "SN1-N01-2026-12-11T16-09-59Z-000472",
-      "origin_node_id": "N01",
-      "sequence": 472,
-      "created_at": "2026-12-11T16:09:59Z",
-      "visibility": "public",
-      "language": "es",
-      "text": "El Nodo Santiago abre otra lectura bajo condiciones templadas; comienza otro ciclo del nodo. El ciclo incorpora al registro un sismo de magnitud 4,5 con ubicaci?n reportada como 60 km al E de Socaire, a unos 1128 km del nodo. El registro de hoy deja abierta la idea de que David Alexander Bijman Molina encuentra en las transformaciones inesperadas una ocasión para responder creativamente al cambio.",
-      "context": {
-        "location": {
-          "zone": "south-america",
-          "country": "Chile",
-          "country_code": "CL",
-          "city": "Santiago",
-          "timezone": "America/Santiago",
-          "latitude": -33.4164,
-          "longitude": -70.6068,
-          "elevation_m": 560.0
-        },
-        "weather": {
-          "status": "available",
-          "provider": "redmeteo-station-aggregate",
-          "requested_at": "2026-12-11T16:09:59Z",
-          "observed_at": "2026-12-11T16:08:17Z",
-          "condition_provider": "open-meteo-current",
-          "condition_observed_at": "2026-12-11T16:00:00Z",
-          "measurement_source_count": 2,
-          "measurement_source_codes": [
-            "RMCL0174",
-            "RMCL0059"
-          ],
-          "location": {
-            "latitude": -33.4164,
-            "longitude": -70.6068
-          },
-          "data": {
-            "temperature_c": 17.8,
-            "relative_humidity_percent": 83.0,
-            "precipitation_mm": 0.8,
-            "pressure_hpa": 1015.12,
-            "wind_speed_kmh": null,
-            "solar_radiation_wm2": 413.27,
-            "condition_code": 51
-          }
-        },
-        "astronomy": {
-          "status": "available",
-          "generated_at": "2026-12-11T16:09:59Z",
-          "observer": {
-            "code": "coord@399",
-            "name": "Santiago · coordenadas N01",
-            "longitude_deg": -70.6068,
-            "latitude_deg": -33.4164,
-            "elevation_km": 0.56,
-            "timezone": "America/Santiago"
-          },
-          "target_count": 21,
-          "available_target_count": 21,
-          "reference_target": {
-            "name": "Sol",
-            "kind": "estrella",
-            "icon": "☀️",
-            "azimuth_deg": 31.213921,
-            "elevation_deg": 78.068963,
-            "visibility": "sobre el horizonte"
-          }
-        },
-        "geology": {
-          "status": "available",
-          "provider": "chile-csn",
-          "provider_label": "Centro Sismológico Nacional",
-          "region_label": "Chile",
-          "country_code": "CL",
-          "generated_at": "2026-12-11T16:09:59Z",
-          "observed_at": "2026-12-11T14:59:48Z",
-          "window_hours": 24,
-          "count": 42,
-          "source_url": "https://www.sismologia.cl/sismicidad/sismos-por-dia.html",
-          "recent_event": {
-            "event_id": "20261211T115948-001",
-            "occurred_at": "2026-12-11T14:59:48Z",
-            "local_time": "2026-12-11 11:59:48",
-            "location": "67 km al NE de Calama",
-            "magnitude": 3.2,
-            "magnitude_text": "3.2 Mlv",
-            "depth_km": 123.0,
-            "depth": "123 km",
-            "latitude": -21.944,
-            "longitude": -68.616,
-            "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397154.html"
-          }
-        },
-        "economy": {
-          "status": "available",
-          "provider": "chile-bcentral",
-          "provider_label": "Banco Central de Chile",
-          "region_label": "Chile",
-          "country_code": "CL",
-          "generated_at": "2026-12-11T16:09:59Z",
-          "observed_at": "2026-12-11T16:09:59Z",
-          "date": "11 de diciembre de 2026",
-          "indicators": [
-            {
-              "label": "UF",
-              "value": "$41.517,96",
-              "group": "general"
-            },
-            {
-              "label": "UTM (DIC)",
-              "value": "$72.802",
-              "group": "general"
-            },
-            {
-              "label": "Dólar observado",
-              "value": "$1.029,09",
-              "group": "general"
-            },
-            {
-              "label": "Euro",
-              "value": "$1.110,85",
-              "group": "general"
-            }
-          ],
-          "inflation": [
-            {
-              "label": "IPC (NOV) mensual",
-              "value": "0,6",
-              "group": "inflation"
-            },
-            {
-              "label": "IPC (NOV) anual",
-              "value": "4,8",
-              "group": "inflation"
-            },
-            {
-              "label": "TPM",
-              "value": "4,5%",
-              "group": "inflation"
-            }
-          ],
-          "source_url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
-        }
-      },
-      "generator": {
-        "generator_id": "sonantia-context-composer-06",
-        "catalog_version": "2026-08-10-catalog-extended-04",
-        "catalog_hash": "sha256:cc084f35f041392fadf131a3692c722505bc9c54f394fcb2f8ab90135011d72b",
-        "group_id": "contextual",
-        "selection_policy": "deterministic_factorized",
-        "selected_values": [
-          {
-            "part_id": "opening",
-            "value_id": "apertura-contextual-mild-0350"
-          },
-          {
-            "part_id": "opening-family",
-            "value_id": "mild"
-          },
-          {
-            "part_id": "source-geology",
-            "value_id": "fuente-geologia-032-sismo-magnitud-sismo-distancia"
-          },
-          {
-            "part_id": "declaration",
-            "value_id": "declaracion-ampliada-013"
-          },
-          {
-            "part_id": "declaration-family",
-            "value_id": "neutral"
-          },
-          {
-            "part_id": "declaration-family",
-            "value_id": "present-moment"
-          },
-          {
-            "part_id": "affirmation",
-            "value_id": "consolidado-frase-000335"
-          },
-          {
-            "part_id": "source-selection",
-            "value_id": "geology"
-          }
-        ],
-        "affirmation_text": "David Alexander Bijman Molina encuentra en las transformaciones inesperadas una ocasión para responder creativamente al cambio."
-      },
-      "content_hash": "sha256:bda9fb2c081a121e118715b7c09f17c3542fcefd264d5dffe6cf6d8669a9f321"
-    },
-    {
-      "network_id": "sonantia-network",
-      "protocol_version": "1.0",
-      "network_epoch": "SN1-2026-08-02",
-      "message_id": "SN1-N01-2026-12-11T10-09-05Z-000471",
-      "origin_node_id": "N01",
-      "sequence": 471,
-      "created_at": "2026-12-11T10:09:05Z",
-      "visibility": "public",
-      "language": "es",
-      "text": "Desde Santiago, una temperatura moderada enmarca otra observación; comienza otro ciclo del nodo. Desde Santiago, la lectura sísmica registra un sismo de magnitud 4,5 con ubicaci?n reportada como 60 km al E de Socaire, ocurrido hace aproximadamente 17,2 horas. Esta observación enlaza con la idea de que un futuro materialmente próspero se consolida cuando David Alexander Bijman Molina logra cerrar acuerdos claros y transparentes y asegurar ingresos recurrentes.",
-      "context": {
-        "location": {
-          "zone": "south-america",
-          "country": "Chile",
-          "country_code": "CL",
-          "city": "Santiago",
-          "timezone": "America/Santiago",
-          "latitude": -33.4164,
-          "longitude": -70.6068,
-          "elevation_m": 560.0
-        },
-        "weather": {
-          "status": "available",
-          "provider": "redmeteo-station-aggregate",
-          "requested_at": "2026-12-11T10:09:05Z",
-          "observed_at": "2026-12-11T09:58:16Z",
-          "condition_provider": "open-meteo-current",
-          "condition_observed_at": "2026-12-11T10:00:00Z",
-          "measurement_source_count": 2,
-          "measurement_source_codes": [
-            "RMCL0174",
-            "RMCL0059"
-          ],
-          "location": {
-            "latitude": -33.4164,
-            "longitude": -70.6068
-          },
-          "data": {
-            "temperature_c": 16.25,
-            "relative_humidity_percent": 77.0,
-            "precipitation_mm": 0.0,
-            "pressure_hpa": 1013.27,
-            "wind_speed_kmh": null,
-            "solar_radiation_wm2": 8.0,
-            "condition_code": 2
-          }
-        },
-        "astronomy": {
-          "status": "available",
-          "generated_at": "2026-12-11T10:09:05Z",
-          "observer": {
-            "code": "coord@399",
-            "name": "Santiago · coordenadas N01",
-            "longitude_deg": -70.6068,
-            "latitude_deg": -33.4164,
-            "elevation_km": 0.56,
-            "timezone": "America/Santiago"
-          },
-          "target_count": 21,
-          "available_target_count": 21,
-          "reference_target": {
-            "name": "Sol",
-            "kind": "estrella",
-            "icon": "☀️",
-            "azimuth_deg": 112.840305,
-            "elevation_deg": 7.250061,
-            "visibility": "sobre el horizonte"
-          }
-        },
-        "geology": {
-          "status": "available",
-          "provider": "chile-csn",
-          "provider_label": "Centro Sismológico Nacional",
-          "region_label": "Chile",
-          "country_code": "CL",
-          "generated_at": "2026-12-11T10:09:05Z",
-          "observed_at": "2026-12-11T10:00:02Z",
-          "window_hours": 24,
-          "count": 45,
-          "source_url": "https://www.sismologia.cl/sismicidad/sismos-por-dia.html",
-          "recent_event": {
-            "event_id": "20261211T070002-001",
-            "occurred_at": "2026-12-11T10:00:02Z",
-            "local_time": "2026-12-11 07:00:02",
-            "location": "44 km al O de Concepción",
-            "magnitude": 3.2,
-            "magnitude_text": "3.2 Mlv",
-            "depth_km": 40.0,
-            "depth": "40 km",
-            "latitude": -36.717,
-            "longitude": -73.53,
-            "url": "https://www.sismologia.cl/sismicidad/informes/2026/12/397130.html"
-          }
-        },
-        "economy": {
-          "status": "available",
-          "provider": "chile-bcentral",
-          "provider_label": "Banco Central de Chile",
-          "region_label": "Chile",
-          "country_code": "CL",
-          "generated_at": "2026-12-11T10:09:05Z",
-          "observed_at": "2026-12-11T10:09:05Z",
-          "date": "11 de diciembre de 2026",
-          "indicators": [
-            {
-              "label": "UF",
-              "value": "$41.517,96",
-              "group": "general"
-            },
-            {
-              "label": "UTM (DIC)",
-              "value": "$72.802",
-              "group": "general"
-            },
-            {
-              "label": "Dólar observado",
-              "value": "$1.029,09",
-              "group": "general"
-            },
-            {
-              "label": "Euro",
-              "value": "$1.110,85",
-              "group": "general"
-            }
-          ],
-          "inflation": [
-            {
-              "label": "IPC (NOV) mensual",
-              "value": "0,6",
-              "group": "inflation"
-            },
-            {
-              "label": "IPC (NOV) anual",
-              "value": "4,8",
-              "group": "inflation"
-            },
-            {
-              "label": "TPM",
-              "value": "4,5%",
-              "group": "inflation"
-            }
-          ],
-          "source_url": "https://si3.bcentral.cl/Bdemovil/BDE/IndicadoresDiarios"
-        }
-      },
-      "generator": {
-        "generator_id": "sonantia-context-composer-06",
-        "catalog_version": "2026-08-10-catalog-extended-04",
-        "catalog_hash": "sha256:cc084f35f041392fadf131a3692c722505bc9c54f394fcb2f8ab90135011d72b",
-        "group_id": "contextual",
-        "selection_policy": "deterministic_factorized",
-        "selected_values": [
-          {
-            "part_id": "opening",
-            "value_id": "apertura-contextual-mild-0326"
-          },
-          {
-            "part_id": "opening-family",
-            "value_id": "mild"
-          },
-          {
-            "part_id": "source-geology",
-            "value_id": "fuente-geologia-025-sismo-magnitud-sismo-antiguedad"
-          },
-          {
-            "part_id": "declaration",
-            "value_id": "declaracion-ampliada-218"
-          },
-          {
-            "part_id": "declaration-family",
-            "value_id": "neutral"
-          },
-          {
-            "part_id": "declaration-family",
-            "value_id": "observation"
-          },
-          {
-            "part_id": "affirmation",
-            "value_id": "consolidado-frase-003290"
-          },
-          {
-            "part_id": "source-selection",
-            "value_id": "geology"
-          }
-        ],
-        "affirmation_text": "Un futuro materialmente próspero se consolida cuando David Alexander Bijman Molina logra cerrar acuerdos claros y transparentes y asegurar ingresos recurrentes."
-      },
-      "content_hash": "sha256:425a29157bd0deddce1bacd8990fd3129baa64bf352c4993855112f8baee3b3a"
     }
   ]
 }
