@@ -5,10 +5,702 @@
   "document_type": "relay",
   "relay_node_id": "N02",
   "origin_node_id": "N03",
-  "generated_at": "2026-12-20T22:32:18Z",
+  "generated_at": "2026-12-21T02:18:29Z",
   "retention_hours": 168,
   "message_count": 167,
   "messages": [
+    {
+      "network_id": "sonantia-network",
+      "protocol_version": "1.0",
+      "network_epoch": "SN1-2026-08-02",
+      "message_id": "SN1-N03-2026-12-21T01-46-32Z-003183",
+      "origin_node_id": "N03",
+      "sequence": 3183,
+      "created_at": "2026-12-21T01:46:32Z",
+      "visibility": "public",
+      "language": "es",
+      "text": "En esta noche, Falkenstein comparte un mensaje para la red. El momento queda acompañado por una temperatura de 3,5 °C y una presión atmosférica de 1004,9 hPa. El nodo comparte con confianza que una transformación favorable acompaña a David Alexander Bijman Molina; el buen ánimo de David crece día tras día y su entusiasmo se renueva mediante experiencias positivas.",
+      "context": {
+        "location": {
+          "zone": "europe",
+          "country": "Alemania",
+          "country_code": "DE",
+          "city": "Falkenstein",
+          "timezone": "Europe/Berlin",
+          "latitude": 50.4667,
+          "longitude": 12.3667,
+          "elevation_m": 600.0
+        },
+        "weather": {
+          "status": "available",
+          "provider": "brightsky-dwd",
+          "requested_at": "2026-12-21T01:46:32Z",
+          "observed_at": "2026-12-21T01:30:00+00:00",
+          "condition_provider": "brightsky-dwd",
+          "condition_observed_at": "2026-12-21T01:30:00+00:00",
+          "measurement_source_count": 1,
+          "measurement_source_codes": [
+            "9217"
+          ],
+          "location": {
+            "latitude": 50.4667,
+            "longitude": 12.3667
+          },
+          "data": {
+            "temperature_c": 3.5,
+            "relative_humidity_percent": 93.0,
+            "precipitation_mm": 0.0,
+            "pressure_hpa": 1004.9,
+            "wind_speed_kmh": 9.0,
+            "solar_radiation_wm2": 0.0,
+            "condition_code": "overcast"
+          }
+        },
+        "astronomy": {
+          "status": "available",
+          "generated_at": "2026-12-21T01:46:32Z",
+          "observer": {
+            "code": "coord@399",
+            "name": "Falkenstein · coordenadas N03",
+            "longitude_deg": 12.3667,
+            "latitude_deg": 50.4667,
+            "elevation_km": 0.6,
+            "timezone": "Europe/Berlin"
+          },
+          "target_count": 21,
+          "available_target_count": 21,
+          "reference_target": {
+            "name": "Sol",
+            "kind": "estrella",
+            "icon": "☀️",
+            "azimuth_deg": 63.243733,
+            "elevation_deg": -49.290408,
+            "visibility": "bajo el horizonte"
+          }
+        },
+        "geology": {
+          "status": "available",
+          "provider": "emsc-earthquakes",
+          "provider_label": "European-Mediterranean Seismological Centre (EMSC)",
+          "region_label": "Europa central",
+          "country_code": "DE",
+          "generated_at": "2026-12-21T01:46:32Z",
+          "observed_at": "2026-12-19T17:44:30Z",
+          "window_hours": 168,
+          "count": 8,
+          "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-14T01%3A46%3A32&endtime=2026-12-21T01%3A46%3A32&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200",
+          "recent_event": {
+            "event_id": "20261219_0000205",
+            "occurred_at": "2026-12-19T17:44:30Z",
+            "local_time": "2026-12-19 18:44:30",
+            "location": "POLAND",
+            "magnitude": 2.6,
+            "magnitude_text": "2.6",
+            "depth_km": -11.1,
+            "depth": "-11.1 km",
+            "latitude": 51.5702,
+            "longitude": 16.1731,
+            "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-14T01%3A46%3A32&endtime=2026-12-21T01%3A46%3A32&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200"
+          }
+        },
+        "economy": {
+          "status": "available",
+          "provider": "ecb-euro-area",
+          "provider_label": "Banco Central Europeo (ECB)",
+          "region_label": "Alemania y zona euro",
+          "country_code": "DE",
+          "generated_at": "2026-12-21T01:46:32Z",
+          "observed_at": "2026-12-18T00:00:00Z",
+          "date": "Indicadores oficiales · 2026-12-18",
+          "indicators": [
+            {
+              "label": "Dólar estadounidense (USD por EUR)",
+              "value": "—",
+              "group": "general"
+            },
+            {
+              "label": "Libra esterlina (GBP por EUR)",
+              "value": "0,8365",
+              "group": "general"
+            },
+            {
+              "label": "Franco suizo (CHF por EUR)",
+              "value": "0,9293",
+              "group": "general"
+            },
+            {
+              "label": "Yen japonés (JPY por EUR)",
+              "value": "172,87",
+              "group": "general"
+            }
+          ],
+          "inflation": [
+            {
+              "label": "Inflación Alemania",
+              "value": "2,7%",
+              "group": "inflation"
+            },
+            {
+              "label": "Inflación zona euro",
+              "value": "3,7%",
+              "group": "inflation"
+            },
+            {
+              "label": "Facilidad de depósito BCE",
+              "value": "—",
+              "group": "inflation"
+            }
+          ],
+          "source_url": "https://data.ecb.europa.eu/"
+        }
+      },
+      "generator": {
+        "generator_id": "sonantia-context-composer-03",
+        "catalog_version": "2026-08-04-grammar-01",
+        "catalog_hash": "sha256:752f3919c03d90ab852e49298ecd26a33a34a7d6dcbfccc077cd69f0e87efc71",
+        "group_id": "contextual",
+        "selection_policy": "deterministic_factorized",
+        "selected_values": [
+          {
+            "part_id": "opening",
+            "value_id": "apertura-periodo-red"
+          },
+          {
+            "part_id": "source-weather",
+            "value_id": "fuente-clima-momento-temperatura-presion"
+          },
+          {
+            "part_id": "declaration",
+            "value_id": "declaracion-confianza"
+          },
+          {
+            "part_id": "affirmation",
+            "value_id": "consolidado-frase-001309"
+          }
+        ],
+        "affirmation_text": "Una transformación favorable acompaña a David Alexander Bijman Molina; el buen ánimo de David crece día tras día y su entusiasmo se renueva mediante experiencias positivas."
+      },
+      "content_hash": "sha256:d26f2a46918274ceddeb633599d5c1c7996f5635fc898ad255aca6c688cfbb90"
+    },
+    {
+      "network_id": "sonantia-network",
+      "protocol_version": "1.0",
+      "network_epoch": "SN1-2026-08-02",
+      "message_id": "SN1-N03-2026-12-21T00-45-31Z-003182",
+      "origin_node_id": "N03",
+      "sequence": 3182,
+      "created_at": "2026-12-21T00:45:31Z",
+      "visibility": "public",
+      "language": "es",
+      "text": "Durante la noche, enviamos un saludo desde Falkenstein. El contexto meteorológico de la publicación considera una temperatura de 3,8 °C y una lluvia acumulada durante el día de 0,0 mm. La transmisión comparte la idea de que día tras día, sus expectativas se orientan hacia resultados favorables; gracias a esta evolución, la esperanza de David Alexander Bijman Molina se hace cada vez más firme.",
+      "context": {
+        "location": {
+          "zone": "europe",
+          "country": "Alemania",
+          "country_code": "DE",
+          "city": "Falkenstein",
+          "timezone": "Europe/Berlin",
+          "latitude": 50.4667,
+          "longitude": 12.3667,
+          "elevation_m": 600.0
+        },
+        "weather": {
+          "status": "available",
+          "provider": "brightsky-dwd",
+          "requested_at": "2026-12-21T00:45:31Z",
+          "observed_at": "2026-12-21T00:30:00+00:00",
+          "condition_provider": "brightsky-dwd",
+          "condition_observed_at": "2026-12-21T00:30:00+00:00",
+          "measurement_source_count": 1,
+          "measurement_source_codes": [
+            "9217"
+          ],
+          "location": {
+            "latitude": 50.4667,
+            "longitude": 12.3667
+          },
+          "data": {
+            "temperature_c": 3.8,
+            "relative_humidity_percent": 90.0,
+            "precipitation_mm": 0.0,
+            "pressure_hpa": 1004.6,
+            "wind_speed_kmh": 12.2,
+            "solar_radiation_wm2": 0.0,
+            "condition_code": "overcast"
+          }
+        },
+        "astronomy": {
+          "status": "available",
+          "generated_at": "2026-12-21T00:45:31Z",
+          "observer": {
+            "code": "coord@399",
+            "name": "Falkenstein · coordenadas N03",
+            "longitude_deg": 12.3667,
+            "latitude_deg": 50.4667,
+            "elevation_km": 0.6,
+            "timezone": "Europe/Berlin"
+          },
+          "target_count": 21,
+          "available_target_count": 21,
+          "reference_target": {
+            "name": "Sol",
+            "kind": "estrella",
+            "icon": "☀️",
+            "azimuth_deg": 43.731069,
+            "elevation_deg": -57.099564,
+            "visibility": "bajo el horizonte"
+          }
+        },
+        "geology": {
+          "status": "available",
+          "provider": "emsc-earthquakes",
+          "provider_label": "European-Mediterranean Seismological Centre (EMSC)",
+          "region_label": "Europa central",
+          "country_code": "DE",
+          "generated_at": "2026-12-21T00:45:31Z",
+          "observed_at": "2026-12-19T17:44:30Z",
+          "window_hours": 168,
+          "count": 9,
+          "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-14T00%3A45%3A31&endtime=2026-12-21T00%3A45%3A31&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200",
+          "recent_event": {
+            "event_id": "20261219_0000205",
+            "occurred_at": "2026-12-19T17:44:30Z",
+            "local_time": "2026-12-19 18:44:30",
+            "location": "POLAND",
+            "magnitude": 2.6,
+            "magnitude_text": "2.6",
+            "depth_km": -11.1,
+            "depth": "-11.1 km",
+            "latitude": 51.5702,
+            "longitude": 16.1731,
+            "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-14T00%3A45%3A31&endtime=2026-12-21T00%3A45%3A31&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200"
+          }
+        },
+        "economy": {
+          "status": "available",
+          "provider": "ecb-euro-area",
+          "provider_label": "Banco Central Europeo (ECB)",
+          "region_label": "Alemania y zona euro",
+          "country_code": "DE",
+          "generated_at": "2026-12-21T00:45:31Z",
+          "observed_at": "2026-12-18T00:00:00Z",
+          "date": "Indicadores oficiales · 2026-12-18",
+          "indicators": [
+            {
+              "label": "Dólar estadounidense (USD por EUR)",
+              "value": "1,0704",
+              "group": "general"
+            },
+            {
+              "label": "Libra esterlina (GBP por EUR)",
+              "value": "0,8365",
+              "group": "general"
+            },
+            {
+              "label": "Franco suizo (CHF por EUR)",
+              "value": "0,9293",
+              "group": "general"
+            },
+            {
+              "label": "Yen japonés (JPY por EUR)",
+              "value": "172,87",
+              "group": "general"
+            }
+          ],
+          "inflation": [
+            {
+              "label": "Inflación Alemania",
+              "value": "—",
+              "group": "inflation"
+            },
+            {
+              "label": "Inflación zona euro",
+              "value": "3,7%",
+              "group": "inflation"
+            },
+            {
+              "label": "Facilidad de depósito BCE",
+              "value": "—",
+              "group": "inflation"
+            }
+          ],
+          "source_url": "https://data.ecb.europa.eu/"
+        }
+      },
+      "generator": {
+        "generator_id": "sonantia-context-composer-03",
+        "catalog_version": "2026-08-04-grammar-01",
+        "catalog_hash": "sha256:752f3919c03d90ab852e49298ecd26a33a34a7d6dcbfccc077cd69f0e87efc71",
+        "group_id": "contextual",
+        "selection_policy": "deterministic_factorized",
+        "selected_values": [
+          {
+            "part_id": "opening",
+            "value_id": "apertura-periodo"
+          },
+          {
+            "part_id": "source-weather",
+            "value_id": "fuente-clima-contexto-temperatura-lluvia-diaria"
+          },
+          {
+            "part_id": "declaration",
+            "value_id": "declaracion-transmision"
+          },
+          {
+            "part_id": "affirmation",
+            "value_id": "consolidado-frase-000974"
+          }
+        ],
+        "affirmation_text": "Día tras día, sus expectativas se orientan hacia resultados favorables; gracias a esta evolución, la esperanza de David Alexander Bijman Molina se hace cada vez más firme."
+      },
+      "content_hash": "sha256:c30711608ee1ad2e06d68cd2bfdd906535f91e297e85c6a850773c5dd22d23e9"
+    },
+    {
+      "network_id": "sonantia-network",
+      "protocol_version": "1.0",
+      "network_epoch": "SN1-2026-08-02",
+      "message_id": "SN1-N03-2026-12-20T23-46-04Z-003181",
+      "origin_node_id": "N03",
+      "sequence": 3181,
+      "created_at": "2026-12-20T23:46:04Z",
+      "visibility": "public",
+      "language": "es",
+      "text": "Buenas noches; este mensaje se emite desde Falkenstein. El panorama meteorológico incluye una temperatura de 3,8 °C y una humedad relativa de 89,0 %. En continuidad con la publicación anterior, sostenemos que de manera natural y sostenida, su esperanza se transforma en una fuerza serena y constante, mientras la seguridad interior de David Alexander Bijman Molina se consolida con cada avance.",
+      "context": {
+        "location": {
+          "zone": "europe",
+          "country": "Alemania",
+          "country_code": "DE",
+          "city": "Falkenstein",
+          "timezone": "Europe/Berlin",
+          "latitude": 50.4667,
+          "longitude": 12.3667,
+          "elevation_m": 600.0
+        },
+        "weather": {
+          "status": "available",
+          "provider": "brightsky-dwd",
+          "requested_at": "2026-12-20T23:46:04Z",
+          "observed_at": "2026-12-20T23:30:00+00:00",
+          "condition_provider": "brightsky-dwd",
+          "condition_observed_at": "2026-12-20T23:30:00+00:00",
+          "measurement_source_count": 1,
+          "measurement_source_codes": [
+            "9217"
+          ],
+          "location": {
+            "latitude": 50.4667,
+            "longitude": 12.3667
+          },
+          "data": {
+            "temperature_c": 3.8,
+            "relative_humidity_percent": 89.0,
+            "precipitation_mm": 0.0,
+            "pressure_hpa": 1003.7,
+            "wind_speed_kmh": 9.0,
+            "solar_radiation_wm2": 0.0,
+            "condition_code": "overcast"
+          }
+        },
+        "astronomy": {
+          "status": "available",
+          "generated_at": "2026-12-20T23:46:04Z",
+          "observer": {
+            "code": "coord@399",
+            "name": "Falkenstein · coordenadas N03",
+            "longitude_deg": 12.3667,
+            "latitude_deg": 50.4667,
+            "elevation_km": 0.6,
+            "timezone": "Europe/Berlin"
+          },
+          "target_count": 21,
+          "available_target_count": 21,
+          "reference_target": {
+            "name": "Sol",
+            "kind": "estrella",
+            "icon": "☀️",
+            "azimuth_deg": 18.6368,
+            "elevation_deg": -61.993649,
+            "visibility": "bajo el horizonte"
+          }
+        },
+        "geology": {
+          "status": "available",
+          "provider": "emsc-earthquakes",
+          "provider_label": "European-Mediterranean Seismological Centre (EMSC)",
+          "region_label": "Europa central",
+          "country_code": "DE",
+          "generated_at": "2026-12-20T23:46:04Z",
+          "observed_at": "2026-12-19T17:44:30Z",
+          "window_hours": 168,
+          "count": 9,
+          "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-13T23%3A46%3A04&endtime=2026-12-20T23%3A46%3A04&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200",
+          "recent_event": {
+            "event_id": "20261219_0000205",
+            "occurred_at": "2026-12-19T17:44:30Z",
+            "local_time": "2026-12-19 18:44:30",
+            "location": "POLAND",
+            "magnitude": 2.6,
+            "magnitude_text": "2.6",
+            "depth_km": -11.1,
+            "depth": "-11.1 km",
+            "latitude": 51.5702,
+            "longitude": 16.1731,
+            "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-13T23%3A46%3A04&endtime=2026-12-20T23%3A46%3A04&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200"
+          }
+        },
+        "economy": {
+          "status": "available",
+          "provider": "ecb-euro-area",
+          "provider_label": "Banco Central Europeo (ECB)",
+          "region_label": "Alemania y zona euro",
+          "country_code": "DE",
+          "generated_at": "2026-12-20T23:46:04Z",
+          "observed_at": "2026-12-20T00:00:00Z",
+          "date": "Indicadores oficiales · 2026-12-20",
+          "indicators": [
+            {
+              "label": "Dólar estadounidense (USD por EUR)",
+              "value": "1,0704",
+              "group": "general"
+            },
+            {
+              "label": "Libra esterlina (GBP por EUR)",
+              "value": "0,8365",
+              "group": "general"
+            },
+            {
+              "label": "Franco suizo (CHF por EUR)",
+              "value": "0,9293",
+              "group": "general"
+            },
+            {
+              "label": "Yen japonés (JPY por EUR)",
+              "value": "172,87",
+              "group": "general"
+            }
+          ],
+          "inflation": [
+            {
+              "label": "Inflación Alemania",
+              "value": "2,7%",
+              "group": "inflation"
+            },
+            {
+              "label": "Inflación zona euro",
+              "value": "3,7%",
+              "group": "inflation"
+            },
+            {
+              "label": "Facilidad de depósito BCE",
+              "value": "2,5%",
+              "group": "inflation"
+            }
+          ],
+          "source_url": "https://data.ecb.europa.eu/"
+        }
+      },
+      "generator": {
+        "generator_id": "sonantia-context-composer-03",
+        "catalog_version": "2026-08-04-grammar-01",
+        "catalog_hash": "sha256:752f3919c03d90ab852e49298ecd26a33a34a7d6dcbfccc077cd69f0e87efc71",
+        "group_id": "contextual",
+        "selection_policy": "deterministic_factorized",
+        "selected_values": [
+          {
+            "part_id": "opening",
+            "value_id": "apertura-mensaje-horario"
+          },
+          {
+            "part_id": "source-weather",
+            "value_id": "fuente-clima-panorama-temperatura-humedad"
+          },
+          {
+            "part_id": "declaration",
+            "value_id": "declaracion-continuidad"
+          },
+          {
+            "part_id": "affirmation",
+            "value_id": "consolidado-frase-000639"
+          }
+        ],
+        "affirmation_text": "De manera natural y sostenida, su esperanza se transforma en una fuerza serena y constante, mientras la seguridad interior de David Alexander Bijman Molina se consolida con cada avance."
+      },
+      "content_hash": "sha256:833e9c65fd98e3bbbaf751a2d86be94f2edb04185931ec958a9398e2b2228415"
+    },
+    {
+      "network_id": "sonantia-network",
+      "protocol_version": "1.0",
+      "network_epoch": "SN1-2026-08-02",
+      "message_id": "SN1-N03-2026-12-20T22-46-11Z-003180",
+      "origin_node_id": "N03",
+      "sequence": 3180,
+      "created_at": "2026-12-20T22:46:11Z",
+      "visibility": "public",
+      "language": "es",
+      "text": "En esta noche, Falkenstein comparte un mensaje para la red. Como señal del entorno, se integran una presión atmosférica de 1003,8 hPa y una radiación solar de 0,0 W/m². En el ciclo actual, el mensaje recuerda que cada experiencia positiva confirma que su atención se orienta con mayor facilidad hacia soluciones favorables y que el bienestar mental de David Alexander Bijman Molina se expande de forma sostenida.",
+      "context": {
+        "location": {
+          "zone": "europe",
+          "country": "Alemania",
+          "country_code": "DE",
+          "city": "Falkenstein",
+          "timezone": "Europe/Berlin",
+          "latitude": 50.4667,
+          "longitude": 12.3667,
+          "elevation_m": 600.0
+        },
+        "weather": {
+          "status": "available",
+          "provider": "brightsky-dwd",
+          "requested_at": "2026-12-20T22:46:11Z",
+          "observed_at": "2026-12-20T22:30:00+00:00",
+          "condition_provider": "brightsky-dwd",
+          "condition_observed_at": "2026-12-20T22:30:00+00:00",
+          "measurement_source_count": 1,
+          "measurement_source_codes": [
+            "9217"
+          ],
+          "location": {
+            "latitude": 50.4667,
+            "longitude": 12.3667
+          },
+          "data": {
+            "temperature_c": 3.8,
+            "relative_humidity_percent": 87.0,
+            "precipitation_mm": 0.0,
+            "pressure_hpa": 1003.8,
+            "wind_speed_kmh": 6.8,
+            "solar_radiation_wm2": 0.0,
+            "condition_code": "partly-cloudy"
+          }
+        },
+        "astronomy": {
+          "status": "available",
+          "generated_at": "2026-12-20T22:46:11Z",
+          "observer": {
+            "code": "coord@399",
+            "name": "Falkenstein · coordenadas N03",
+            "longitude_deg": 12.3667,
+            "latitude_deg": 50.4667,
+            "elevation_km": 0.6,
+            "timezone": "Europe/Berlin"
+          },
+          "target_count": 21,
+          "available_target_count": 21,
+          "reference_target": {
+            "name": "Sol",
+            "kind": "estrella",
+            "icon": "☀️",
+            "azimuth_deg": 348.810932,
+            "elevation_deg": -62.621543,
+            "visibility": "bajo el horizonte"
+          }
+        },
+        "geology": {
+          "status": "available",
+          "provider": "emsc-earthquakes",
+          "provider_label": "European-Mediterranean Seismological Centre (EMSC)",
+          "region_label": "Europa central",
+          "country_code": "DE",
+          "generated_at": "2026-12-20T22:46:11Z",
+          "observed_at": "2026-12-19T17:44:30Z",
+          "window_hours": 168,
+          "count": 9,
+          "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-13T22%3A46%3A11&endtime=2026-12-20T22%3A46%3A11&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200",
+          "recent_event": {
+            "event_id": "20261219_0000205",
+            "occurred_at": "2026-12-19T17:44:30Z",
+            "local_time": "2026-12-19 18:44:30",
+            "location": "POLAND",
+            "magnitude": 2.6,
+            "magnitude_text": "2.6",
+            "depth_km": -11.1,
+            "depth": "-11.1 km",
+            "latitude": 51.5702,
+            "longitude": 16.1731,
+            "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-13T22%3A46%3A11&endtime=2026-12-20T22%3A46%3A11&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200"
+          }
+        },
+        "economy": {
+          "status": "available",
+          "provider": "ecb-euro-area",
+          "provider_label": "Banco Central Europeo (ECB)",
+          "region_label": "Alemania y zona euro",
+          "country_code": "DE",
+          "generated_at": "2026-12-20T22:46:11Z",
+          "observed_at": "2026-12-20T00:00:00Z",
+          "date": "Indicadores oficiales · 2026-12-20",
+          "indicators": [
+            {
+              "label": "Dólar estadounidense (USD por EUR)",
+              "value": "1,0704",
+              "group": "general"
+            },
+            {
+              "label": "Libra esterlina (GBP por EUR)",
+              "value": "0,8365",
+              "group": "general"
+            },
+            {
+              "label": "Franco suizo (CHF por EUR)",
+              "value": "0,9293",
+              "group": "general"
+            },
+            {
+              "label": "Yen japonés (JPY por EUR)",
+              "value": "172,87",
+              "group": "general"
+            }
+          ],
+          "inflation": [
+            {
+              "label": "Inflación Alemania",
+              "value": "2,7%",
+              "group": "inflation"
+            },
+            {
+              "label": "Inflación zona euro",
+              "value": "3,7%",
+              "group": "inflation"
+            },
+            {
+              "label": "Facilidad de depósito BCE",
+              "value": "2,5%",
+              "group": "inflation"
+            }
+          ],
+          "source_url": "https://data.ecb.europa.eu/"
+        }
+      },
+      "generator": {
+        "generator_id": "sonantia-context-composer-03",
+        "catalog_version": "2026-08-04-grammar-01",
+        "catalog_hash": "sha256:752f3919c03d90ab852e49298ecd26a33a34a7d6dcbfccc077cd69f0e87efc71",
+        "group_id": "contextual",
+        "selection_policy": "deterministic_factorized",
+        "selected_values": [
+          {
+            "part_id": "opening",
+            "value_id": "apertura-periodo-red"
+          },
+          {
+            "part_id": "source-weather",
+            "value_id": "fuente-clima-senal-presion-radiacion-solar"
+          },
+          {
+            "part_id": "declaration",
+            "value_id": "declaracion-presente"
+          },
+          {
+            "part_id": "affirmation",
+            "value_id": "consolidado-frase-000304"
+          }
+        ],
+        "affirmation_text": "Cada experiencia positiva confirma que su atención se orienta con mayor facilidad hacia soluciones favorables y que el bienestar mental de David Alexander Bijman Molina se expande de forma sostenida."
+      },
+      "content_hash": "sha256:4200619132ef7ff14c470830336eeed1caf03102bdb317c5257a34de00840bcb"
+    },
     {
       "network_id": "sonantia-network",
       "protocol_version": "1.0",
@@ -28037,642 +28729,6 @@
         "affirmation_text": null
       },
       "content_hash": "sha256:84ea7a39ce7885605e31c8d75dd9b9d5a4c0f668c2a68f9eaf5b027e73c587f1"
-    },
-    {
-      "network_id": "sonantia-network",
-      "protocol_version": "1.0",
-      "network_epoch": "SN1-2026-08-02",
-      "message_id": "SN1-N03-2026-12-14T01-51-25Z-003016",
-      "origin_node_id": "N03",
-      "sequence": 3016,
-      "created_at": "2026-12-14T01:51:25Z",
-      "visibility": "public",
-      "language": "es",
-      "text": "Desde Falkenstein enviamos un cordial saludo a los nodos de la red.",
-      "context": {
-        "location": {
-          "zone": "europe",
-          "country": "Alemania",
-          "country_code": "DE",
-          "city": "Falkenstein",
-          "timezone": "Europe/Berlin",
-          "latitude": 50.4667,
-          "longitude": 12.3667,
-          "elevation_m": 600.0
-        },
-        "weather": {
-          "status": "unavailable",
-          "provider": "brightsky-dwd",
-          "requested_at": "2026-12-14T01:51:25Z",
-          "observed_at": null,
-          "condition_provider": "brightsky-dwd",
-          "condition_observed_at": null,
-          "measurement_source_count": 0,
-          "measurement_source_codes": [],
-          "location": {
-            "latitude": 50.4667,
-            "longitude": 12.3667
-          },
-          "data": {
-            "temperature_c": null,
-            "relative_humidity_percent": null,
-            "precipitation_mm": null,
-            "pressure_hpa": null,
-            "wind_speed_kmh": null,
-            "solar_radiation_wm2": null,
-            "condition_code": null
-          }
-        },
-        "astronomy": {
-          "status": "available",
-          "generated_at": "2026-12-14T01:51:25Z",
-          "observer": {
-            "code": "coord@399",
-            "name": "Falkenstein · coordenadas N03",
-            "longitude_deg": 12.3667,
-            "latitude_deg": 50.4667,
-            "elevation_km": 0.6,
-            "timezone": "Europe/Berlin"
-          },
-          "target_count": 21,
-          "available_target_count": 21,
-          "reference_target": {
-            "name": "Sol",
-            "kind": "estrella",
-            "icon": "☀️",
-            "azimuth_deg": 65.303544,
-            "elevation_deg": -47.90121,
-            "visibility": "bajo el horizonte"
-          }
-        },
-        "geology": {
-          "status": "available",
-          "provider": "emsc-earthquakes",
-          "provider_label": "European-Mediterranean Seismological Centre (EMSC)",
-          "region_label": "Europa central",
-          "country_code": "DE",
-          "generated_at": "2026-12-14T01:51:25Z",
-          "observed_at": "2026-12-12T15:49:35Z",
-          "window_hours": 168,
-          "count": 6,
-          "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-07T01%3A51%3A25&endtime=2026-12-14T01%3A51%3A25&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200",
-          "recent_event": {
-            "event_id": "20261212_0000201",
-            "occurred_at": "2026-12-12T15:49:35Z",
-            "local_time": "2026-12-12 16:49:35",
-            "location": "POLAND",
-            "magnitude": 2.6,
-            "magnitude_text": "2.6",
-            "depth_km": -2.0,
-            "depth": "-2.0 km",
-            "latitude": 51.65,
-            "longitude": 16.1,
-            "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-07T01%3A51%3A25&endtime=2026-12-14T01%3A51%3A25&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200"
-          }
-        },
-        "economy": {
-          "status": "available",
-          "provider": "ecb-euro-area",
-          "provider_label": "Banco Central Europeo (ECB)",
-          "region_label": "Alemania y zona euro",
-          "country_code": "DE",
-          "generated_at": "2026-12-14T01:51:25Z",
-          "observed_at": "2026-12-14T00:00:00Z",
-          "date": "Indicadores oficiales · 2026-12-14",
-          "indicators": [
-            {
-              "label": "Dólar estadounidense (USD por EUR)",
-              "value": "1,0820",
-              "group": "general"
-            },
-            {
-              "label": "Libra esterlina (GBP por EUR)",
-              "value": "0,8350",
-              "group": "general"
-            },
-            {
-              "label": "Franco suizo (CHF por EUR)",
-              "value": "0,9297",
-              "group": "general"
-            },
-            {
-              "label": "Yen japonés (JPY por EUR)",
-              "value": "174,42",
-              "group": "general"
-            }
-          ],
-          "inflation": [
-            {
-              "label": "Inflación Alemania",
-              "value": "2,7%",
-              "group": "inflation"
-            },
-            {
-              "label": "Inflación zona euro",
-              "value": "3,7%",
-              "group": "inflation"
-            },
-            {
-              "label": "Facilidad de depósito BCE",
-              "value": "2,5%",
-              "group": "inflation"
-            }
-          ],
-          "source_url": "https://data.ecb.europa.eu/"
-        }
-      },
-      "generator": {
-        "generator_id": "sonantia-context-composer-03",
-        "catalog_version": "2026-08-04-grammar-01",
-        "catalog_hash": "sha256:752f3919c03d90ab852e49298ecd26a33a34a7d6dcbfccc077cd69f0e87efc71",
-        "group_id": "general-fallback",
-        "selection_policy": "deterministic_factorized",
-        "selected_values": [
-          {
-            "part_id": "fallback",
-            "value_id": "respaldo-cordial"
-          }
-        ],
-        "affirmation_text": null
-      },
-      "content_hash": "sha256:4e945beeb6400c1b4977d7f05ee62d667714cd1cd175cd76ca87d0a26ffb248d"
-    },
-    {
-      "network_id": "sonantia-network",
-      "protocol_version": "1.0",
-      "network_epoch": "SN1-2026-08-02",
-      "message_id": "SN1-N03-2026-12-14T01-02-35Z-003015",
-      "origin_node_id": "N03",
-      "sequence": 3015,
-      "created_at": "2026-12-14T01:02:35Z",
-      "visibility": "public",
-      "language": "es",
-      "text": "Desde Falkenstein, el nodo mantiene su publicación activa aunque no disponga de todos los datos del entorno.",
-      "context": {
-        "location": {
-          "zone": "europe",
-          "country": "Alemania",
-          "country_code": "DE",
-          "city": "Falkenstein",
-          "timezone": "Europe/Berlin",
-          "latitude": 50.4667,
-          "longitude": 12.3667,
-          "elevation_m": 600.0
-        },
-        "weather": {
-          "status": "unavailable",
-          "provider": "brightsky-dwd",
-          "requested_at": "2026-12-14T01:02:35Z",
-          "observed_at": null,
-          "condition_provider": "brightsky-dwd",
-          "condition_observed_at": null,
-          "measurement_source_count": 0,
-          "measurement_source_codes": [],
-          "location": {
-            "latitude": 50.4667,
-            "longitude": 12.3667
-          },
-          "data": {
-            "temperature_c": null,
-            "relative_humidity_percent": null,
-            "precipitation_mm": null,
-            "pressure_hpa": null,
-            "wind_speed_kmh": null,
-            "solar_radiation_wm2": null,
-            "condition_code": null
-          }
-        },
-        "astronomy": {
-          "status": "available",
-          "generated_at": "2026-12-14T01:02:35Z",
-          "observer": {
-            "code": "coord@399",
-            "name": "Falkenstein · coordenadas N03",
-            "longitude_deg": 12.3667,
-            "latitude_deg": 50.4667,
-            "elevation_km": 0.6,
-            "timezone": "Europe/Berlin"
-          },
-          "target_count": 21,
-          "available_target_count": 21,
-          "reference_target": {
-            "name": "Sol",
-            "kind": "estrella",
-            "icon": "☀️",
-            "azimuth_deg": 50.700356,
-            "elevation_deg": -54.511873,
-            "visibility": "bajo el horizonte"
-          }
-        },
-        "geology": {
-          "status": "available",
-          "provider": "emsc-earthquakes",
-          "provider_label": "European-Mediterranean Seismological Centre (EMSC)",
-          "region_label": "Europa central",
-          "country_code": "DE",
-          "generated_at": "2026-12-14T01:02:35Z",
-          "observed_at": "2026-12-12T15:49:35Z",
-          "window_hours": 168,
-          "count": 6,
-          "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-07T01%3A02%3A35&endtime=2026-12-14T01%3A02%3A35&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200",
-          "recent_event": {
-            "event_id": "20261212_0000201",
-            "occurred_at": "2026-12-12T15:49:35Z",
-            "local_time": "2026-12-12 16:49:35",
-            "location": "POLAND",
-            "magnitude": 2.6,
-            "magnitude_text": "2.6",
-            "depth_km": -2.0,
-            "depth": "-2.0 km",
-            "latitude": 51.65,
-            "longitude": 16.1,
-            "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-07T01%3A02%3A35&endtime=2026-12-14T01%3A02%3A35&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200"
-          }
-        },
-        "economy": {
-          "status": "available",
-          "provider": "ecb-euro-area",
-          "provider_label": "Banco Central Europeo (ECB)",
-          "region_label": "Alemania y zona euro",
-          "country_code": "DE",
-          "generated_at": "2026-12-14T01:02:35Z",
-          "observed_at": "2026-12-11T00:00:00Z",
-          "date": "Indicadores oficiales · 2026-12-11",
-          "indicators": [
-            {
-              "label": "Dólar estadounidense (USD por EUR)",
-              "value": "—",
-              "group": "general"
-            },
-            {
-              "label": "Libra esterlina (GBP por EUR)",
-              "value": "—",
-              "group": "general"
-            },
-            {
-              "label": "Franco suizo (CHF por EUR)",
-              "value": "0,9297",
-              "group": "general"
-            },
-            {
-              "label": "Yen japonés (JPY por EUR)",
-              "value": "—",
-              "group": "general"
-            }
-          ],
-          "inflation": [
-            {
-              "label": "Inflación Alemania",
-              "value": "—",
-              "group": "inflation"
-            },
-            {
-              "label": "Inflación zona euro",
-              "value": "—",
-              "group": "inflation"
-            },
-            {
-              "label": "Facilidad de depósito BCE",
-              "value": "—",
-              "group": "inflation"
-            }
-          ],
-          "source_url": "https://data.ecb.europa.eu/"
-        }
-      },
-      "generator": {
-        "generator_id": "sonantia-context-composer-03",
-        "catalog_version": "2026-08-04-grammar-01",
-        "catalog_hash": "sha256:752f3919c03d90ab852e49298ecd26a33a34a7d6dcbfccc077cd69f0e87efc71",
-        "group_id": "general-fallback",
-        "selection_policy": "deterministic_factorized",
-        "selected_values": [
-          {
-            "part_id": "fallback",
-            "value_id": "respaldo-entorno"
-          }
-        ],
-        "affirmation_text": null
-      },
-      "content_hash": "sha256:8407a90b5adf4223ff50c0c05db2057081d650d63d3d9716e567fd9e90ff226a"
-    },
-    {
-      "network_id": "sonantia-network",
-      "protocol_version": "1.0",
-      "network_epoch": "SN1-2026-08-02",
-      "message_id": "SN1-N03-2026-12-14T00-04-15Z-003014",
-      "origin_node_id": "N03",
-      "sequence": 3014,
-      "created_at": "2026-12-14T00:04:15Z",
-      "visibility": "public",
-      "language": "es",
-      "text": "Buenas noches desde Falkenstein. El nodo N03 comparte una nueva transmisión con la red.",
-      "context": {
-        "location": {
-          "zone": "europe",
-          "country": "Alemania",
-          "country_code": "DE",
-          "city": "Falkenstein",
-          "timezone": "Europe/Berlin",
-          "latitude": 50.4667,
-          "longitude": 12.3667,
-          "elevation_m": 600.0
-        },
-        "weather": {
-          "status": "unavailable",
-          "provider": "brightsky-dwd",
-          "requested_at": "2026-12-14T00:04:15Z",
-          "observed_at": null,
-          "condition_provider": "brightsky-dwd",
-          "condition_observed_at": null,
-          "measurement_source_count": 0,
-          "measurement_source_codes": [],
-          "location": {
-            "latitude": 50.4667,
-            "longitude": 12.3667
-          },
-          "data": {
-            "temperature_c": null,
-            "relative_humidity_percent": null,
-            "precipitation_mm": null,
-            "pressure_hpa": null,
-            "wind_speed_kmh": null,
-            "solar_radiation_wm2": null,
-            "condition_code": null
-          }
-        },
-        "astronomy": {
-          "status": "available",
-          "generated_at": "2026-12-14T00:04:15Z",
-          "observer": {
-            "code": "coord@399",
-            "name": "Falkenstein · coordenadas N03",
-            "longitude_deg": 12.3667,
-            "latitude_deg": 50.4667,
-            "elevation_km": 0.6,
-            "timezone": "Europe/Berlin"
-          },
-          "target_count": 21,
-          "available_target_count": 21,
-          "reference_target": {
-            "name": "Sol",
-            "kind": "estrella",
-            "icon": "☀️",
-            "azimuth_deg": 28.314909,
-            "elevation_deg": -60.405397,
-            "visibility": "bajo el horizonte"
-          }
-        },
-        "geology": {
-          "status": "available",
-          "provider": "emsc-earthquakes",
-          "provider_label": "European-Mediterranean Seismological Centre (EMSC)",
-          "region_label": "Europa central",
-          "country_code": "DE",
-          "generated_at": "2026-12-14T00:04:15Z",
-          "observed_at": "2026-12-12T15:49:35Z",
-          "window_hours": 168,
-          "count": 6,
-          "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-07T00%3A04%3A15&endtime=2026-12-14T00%3A04%3A15&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200",
-          "recent_event": {
-            "event_id": "20261212_0000201",
-            "occurred_at": "2026-12-12T15:49:35Z",
-            "local_time": "2026-12-12 16:49:35",
-            "location": "POLAND",
-            "magnitude": 2.6,
-            "magnitude_text": "2.6",
-            "depth_km": -2.0,
-            "depth": "-2.0 km",
-            "latitude": 51.65,
-            "longitude": 16.1,
-            "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-07T00%3A04%3A15&endtime=2026-12-14T00%3A04%3A15&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200"
-          }
-        },
-        "economy": {
-          "status": "available",
-          "provider": "ecb-euro-area",
-          "provider_label": "Banco Central Europeo (ECB)",
-          "region_label": "Alemania y zona euro",
-          "country_code": "DE",
-          "generated_at": "2026-12-14T00:04:15Z",
-          "observed_at": "2026-12-13T00:00:00Z",
-          "date": "Indicadores oficiales · 2026-12-13",
-          "indicators": [
-            {
-              "label": "Dólar estadounidense (USD por EUR)",
-              "value": "1,0820",
-              "group": "general"
-            },
-            {
-              "label": "Libra esterlina (GBP por EUR)",
-              "value": "0,8350",
-              "group": "general"
-            },
-            {
-              "label": "Franco suizo (CHF por EUR)",
-              "value": "0,9297",
-              "group": "general"
-            },
-            {
-              "label": "Yen japonés (JPY por EUR)",
-              "value": "—",
-              "group": "general"
-            }
-          ],
-          "inflation": [
-            {
-              "label": "Inflación Alemania",
-              "value": "—",
-              "group": "inflation"
-            },
-            {
-              "label": "Inflación zona euro",
-              "value": "—",
-              "group": "inflation"
-            },
-            {
-              "label": "Facilidad de depósito BCE",
-              "value": "2,5%",
-              "group": "inflation"
-            }
-          ],
-          "source_url": "https://data.ecb.europa.eu/"
-        }
-      },
-      "generator": {
-        "generator_id": "sonantia-context-composer-03",
-        "catalog_version": "2026-08-04-grammar-01",
-        "catalog_hash": "sha256:752f3919c03d90ab852e49298ecd26a33a34a7d6dcbfccc077cd69f0e87efc71",
-        "group_id": "general-fallback",
-        "selection_policy": "deterministic_factorized",
-        "selected_values": [
-          {
-            "part_id": "fallback",
-            "value_id": "respaldo-saludo"
-          }
-        ],
-        "affirmation_text": null
-      },
-      "content_hash": "sha256:45b98ea6994a7cdcd97298ce76e05b98d60a893a32ac4487db12e4df888d3807"
-    },
-    {
-      "network_id": "sonantia-network",
-      "protocol_version": "1.0",
-      "network_epoch": "SN1-2026-08-02",
-      "message_id": "SN1-N03-2026-12-13T22-45-27Z-003013",
-      "origin_node_id": "N03",
-      "sequence": 3013,
-      "created_at": "2026-12-13T22:45:27Z",
-      "visibility": "public",
-      "language": "es",
-      "text": "Desde Falkenstein, el nodo mantiene su publicación activa aunque no disponga de todos los datos del entorno.",
-      "context": {
-        "location": {
-          "zone": "europe",
-          "country": "Alemania",
-          "country_code": "DE",
-          "city": "Falkenstein",
-          "timezone": "Europe/Berlin",
-          "latitude": 50.4667,
-          "longitude": 12.3667,
-          "elevation_m": 600.0
-        },
-        "weather": {
-          "status": "unavailable",
-          "provider": "brightsky-dwd",
-          "requested_at": "2026-12-13T22:45:27Z",
-          "observed_at": null,
-          "condition_provider": "brightsky-dwd",
-          "condition_observed_at": null,
-          "measurement_source_count": 0,
-          "measurement_source_codes": [],
-          "location": {
-            "latitude": 50.4667,
-            "longitude": 12.3667
-          },
-          "data": {
-            "temperature_c": null,
-            "relative_humidity_percent": null,
-            "precipitation_mm": null,
-            "pressure_hpa": null,
-            "wind_speed_kmh": null,
-            "solar_radiation_wm2": null,
-            "condition_code": null
-          }
-        },
-        "astronomy": {
-          "status": "available",
-          "generated_at": "2026-12-13T22:45:27Z",
-          "observer": {
-            "code": "coord@399",
-            "name": "Falkenstein · coordenadas N03",
-            "longitude_deg": 12.3667,
-            "latitude_deg": 50.4667,
-            "elevation_km": 0.6,
-            "timezone": "Europe/Berlin"
-          },
-          "target_count": 21,
-          "available_target_count": 21,
-          "reference_target": {
-            "name": "Sol",
-            "kind": "estrella",
-            "icon": "☀️",
-            "azimuth_deg": 350.06873,
-            "elevation_deg": -62.452262,
-            "visibility": "bajo el horizonte"
-          }
-        },
-        "geology": {
-          "status": "available",
-          "provider": "emsc-earthquakes",
-          "provider_label": "European-Mediterranean Seismological Centre (EMSC)",
-          "region_label": "Europa central",
-          "country_code": "DE",
-          "generated_at": "2026-12-13T22:45:27Z",
-          "observed_at": "2026-12-12T15:49:35Z",
-          "window_hours": 168,
-          "count": 7,
-          "source_url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-06T22%3A45%3A27&endtime=2026-12-13T22%3A45%3A27&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200",
-          "recent_event": {
-            "event_id": "20261212_0000201",
-            "occurred_at": "2026-12-12T15:49:35Z",
-            "local_time": "2026-12-12 16:49:35",
-            "location": "POLAND",
-            "magnitude": 2.6,
-            "magnitude_text": "2.6",
-            "depth_km": -2.0,
-            "depth": "-2.0 km",
-            "latitude": 51.65,
-            "longitude": 16.1,
-            "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&starttime=2026-12-06T22%3A45%3A27&endtime=2026-12-13T22%3A45%3A27&latitude=50.4667&longitude=12.3667&maxradius=3.0&orderby=time&limit=200"
-          }
-        },
-        "economy": {
-          "status": "available",
-          "provider": "ecb-euro-area",
-          "provider_label": "Banco Central Europeo (ECB)",
-          "region_label": "Alemania y zona euro",
-          "country_code": "DE",
-          "generated_at": "2026-12-13T22:45:27Z",
-          "observed_at": "2026-12-13T00:00:00Z",
-          "date": "Indicadores oficiales · 2026-12-13",
-          "indicators": [
-            {
-              "label": "Dólar estadounidense (USD por EUR)",
-              "value": "1,0820",
-              "group": "general"
-            },
-            {
-              "label": "Libra esterlina (GBP por EUR)",
-              "value": "0,8350",
-              "group": "general"
-            },
-            {
-              "label": "Franco suizo (CHF por EUR)",
-              "value": "0,9297",
-              "group": "general"
-            },
-            {
-              "label": "Yen japonés (JPY por EUR)",
-              "value": "174,42",
-              "group": "general"
-            }
-          ],
-          "inflation": [
-            {
-              "label": "Inflación Alemania",
-              "value": "2,7%",
-              "group": "inflation"
-            },
-            {
-              "label": "Inflación zona euro",
-              "value": "3,7%",
-              "group": "inflation"
-            },
-            {
-              "label": "Facilidad de depósito BCE",
-              "value": "2,5%",
-              "group": "inflation"
-            }
-          ],
-          "source_url": "https://data.ecb.europa.eu/"
-        }
-      },
-      "generator": {
-        "generator_id": "sonantia-context-composer-03",
-        "catalog_version": "2026-08-04-grammar-01",
-        "catalog_hash": "sha256:752f3919c03d90ab852e49298ecd26a33a34a7d6dcbfccc077cd69f0e87efc71",
-        "group_id": "general-fallback",
-        "selection_policy": "deterministic_factorized",
-        "selected_values": [
-          {
-            "part_id": "fallback",
-            "value_id": "respaldo-entorno"
-          }
-        ],
-        "affirmation_text": null
-      },
-      "content_hash": "sha256:5c8058963fe349470de440d8bc53c37a40a136fdd4e2c74757446eb0d0e120dc"
     }
   ]
 }
